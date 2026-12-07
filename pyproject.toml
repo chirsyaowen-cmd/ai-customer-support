@@ -1,0 +1,22 @@
+[project]
+name = "ai-customer-support"
+version = "0.1.0"
+description = "Customer support automation from Datalumina Learn"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi[standard]",
+    "google-api-python-client",
+    "google-auth",
+    "psycopg[binary]",
+    "pydantic-ai-slim[anthropic]",
+    "pydantic-settings",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = [
+    "google-auth-oauthlib",
+    "ipykernel",
+    "nest-asyncio",
+    "pydantic-evals",
+]
